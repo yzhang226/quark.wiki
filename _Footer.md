@@ -1,1 +1,1 @@
-![QUARK](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Proton_quark_structure.svg/744px-Proton_quark_structure.svg.png)
+![QUARK](https://cdn2.iconfinder.com/data/icons/sleekxp/Quark.png)
